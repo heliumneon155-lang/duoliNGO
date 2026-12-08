@@ -1,0 +1,2 @@
+# Python Standard Library only
+# No external package dependencies required for basic runtime

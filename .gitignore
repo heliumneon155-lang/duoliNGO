@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite databases & logs
+*.db
+*.sqlite3
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Node / Electron dependencies (if used)
+node_modules/
+npm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
